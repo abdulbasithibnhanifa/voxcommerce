@@ -10,7 +10,7 @@ It verifies and manages Cash-on-Delivery (COD) orders through natural, real-time
 
 This repository is the **complete, independently usable VoxCommerce project** (application source code will live here alongside canonical project documentation):
 
-- [`VOXCOMMERCE_ARCHITECTURE.md`](VOXCOMMERCE_ARCHITECTURE.md) — Canonical system architecture (v1.1.0, `Proposed`)
+- [`VOXCOMMERCE_ARCHITECTURE.md`](VOXCOMMERCE_ARCHITECTURE.md) — Canonical system architecture (v1.2.0, `Proposed`)
 - [`docs/architecture/decisions/`](docs/architecture/decisions/) — Architecture Decision Records (ADRs 001–006, all `Proposed`):
   - [ADR-001: Twilio ConversationRelay as Primary Voice Layer](docs/architecture/decisions/ADR-001-twilio-conversationrelay.md)
   - [ADR-002: Gemini Orchestration, Concurrency Cancellation & Action Boundary](docs/architecture/decisions/ADR-002-gemini-orchestration-and-action-boundary.md)
